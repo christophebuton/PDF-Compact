@@ -5,7 +5,7 @@ Sous Debian, les 2 paquets suivants doivent être présents (sudo apt) :
   - python3-tk
   - ghostscript
 
-Sous Windows, installer :
+Sous Windows (sauf avec version portable),installer :
   - python
   - ghostscript
 
